@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohamed Ashif — Premium UI/UX & Graphic Designer Portfolio</title>
+  <meta name="description" content="Portfolio of Mohamed Ashif. Academic projects, dashboard UIs, and vector graphic designs. Exportable as PDF.">
+  
+  <!-- Premium Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-luxury">
+
+  <!-- Grain Overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor" id="customCursor" aria-hidden="true"></div>
+  <div class="custom-cursor-dot" id="customCursorDot" aria-hidden="true"></div>
+
+  <!-- Floating Blobs Background -->
+  <div class="blobs-container no-print" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Floating Navigation -->
+  <header class="navbar no-print">
+    <div class="nav-container">
+      <a href="#home" class="logo">M. ASHIF <span class="logo-sub">/ BE</span></a>
+      <nav class="nav-links">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">UI/UX Work</a>
+        <a href="#graphics" class="nav-link">Graphics</a>
+        <a href="#process" class="nav-link">Process</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button onclick="window.print()" class="btn-pdf-export" title="Export Portfolio as PDF">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+          Export PDF
+        </button>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle Navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Navigation -->
+  <div class="mobile-menu no-print" id="mobileMenu">
+    <a href="#home" class="mobile-link">Home</a>
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#skills" class="mobile-link">Skills</a>
+    <a href="#projects" class="mobile-link">UI/UX Work</a>
+    <a href="#graphics" class="mobile-link">Graphics</a>
+    <a href="#process" class="mobile-link">Process</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+    <button onclick="window.print()" class="mobile-link btn-pdf-export-mobile">Export PDF</button>
+  </div>
+
+  <main class="content-wrapper">
+
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="section hero-section grid-bg">
+      <div class="container hero-container">
+        <div class="hero-badge animate-fade">
+          <span class="pulse-indicator"></span>
+          <span>Open for UI/UX Design Internship @ Hash Agile</span>
+        </div>
+        <h1 class="hero-title animate-fade delay-1">
+          Mohamed Ashif
+        </h1>
+        <h2 class="hero-subtitle animate-fade delay-2">
+          Aspiring UI/UX &amp; Graphic Designer
+        </h2>
+        <p class="hero-description animate-fade delay-3">
+          CCE engineering student specializing in Figma systems, user interface prototype builds, and pixel-perfect vector design. I craft digital frameworks that balance rigorous usability with high-fidelity luxury aesthetics.
+        </p>
+        <div class="hero-ctas animate-fade delay-4">
+          <a href="#projects" class="btn btn-primary">View Case Studies</a>
+          <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+        </div>
+        <div class="hero-socials animate-fade delay-5">
+          <a href="https://www.linkedin.com/in/mohamed-ashif-323367331/" target="_blank" rel="noopener noreferrer" class="social-icon-link">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect x="2" y="9" width="4" height="12" /><circle cx="4" cy="4" r="2" /></svg>
+            LinkedIn ↗
+          </a>
+          <a href="https://github.com/MOHAMEDASHIF2005" target="_blank" rel="noopener noreferrer" class="social-icon-link">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" /><path d="M9 18c-4.51 2-5-2-7-2" /></svg>
+            GitHub ↗
+          </a>
+        </div>
+      </div>
+      <div class="scroll-indicator no-print">
+        <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+        <span class="scroll-text">Scroll to explore</span>
+      </div>
+    </section>
+
+    <div class="page-break"></div>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">01 / Profile</span>
+          <h2 class="section-title">Design intelligence, code execution.</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="lead-paragraph">
+              I am currently pursuing my Bachelor of Engineering in Computer &amp; Communication Engineering at VSB Engineering College (Graduating 2027). My design approach is driven by the convergence of software technology and visual aesthetics.
+            </p>
+            <p>
+              I specialize in creating clean layouts, structuring scalable design systems in Figma, and conducting user research that informs UX flows. Through coding my own layouts in HTML/CSS/React, I understand developer realities, allowing me to build designs that translate seamlessly into final products.
+            </p>
+            <div class="about-pillars">
+              <div class="pillar">
+                <span class="pillar-num">7.5</span>
+                <span class="pillar-label">Engineering CGPA</span>
+              </div>
+              <div class="pillar">
+                <span class="pillar-num">A2</span>
+                <span class="pillar-label">German Language Proficiency</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-focus-card glass-card">
+            <h3 class="focus-title text-glow">My Focus Areas</h3>
+            <ul class="focus-list font-sans">
+              <li>
+                <strong>Figma Systems:</strong> Building component sets, variant grids, variables, and prototypes.
+              </li>
+              <li>
+                <strong>User Research &amp; Testing:</strong> Mapping personas, conducting usability tests, and iterating flows.
+              </li>
+              <li>
+                <strong>Developer Hand-off:</strong> Structuring inspect-friendly documents with spacing guides and tokens.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="page-break"></div>
+
+    <!-- 3. SKILLS SECTION -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">02 / Capabilities</span>
+          <h2 class="section-title">Layers Panel</h2>
+        </div>
+        <div class="skills-grid">
+          
+          <div class="skills-column glass-card">
+            <h3 class="column-title flex-center gap-2">
+              <svg class="icon text-neon-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+              Design Expertise
+            </h3>
+            <ul class="skills-list font-sans">
+              <li>UI Design</li>
+              <li>UX Design</li>
+              <li>Wireframing</li>
+              <li>Prototyping</li>
+              <li>User Flows</li>
+              <li>Design Thinking</li>
+              <li>Responsive Layouts</li>
+              <li>Typography</li>
+              <li>Color Theory</li>
+            </ul>
+          </div>
+
+          <div class="skills-column glass-card">
+            <h3 class="column-title flex-center gap-2">
+              <svg class="icon text-neon-purple" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              Industry Tools
+            </h3>
+            <ul class="skills-list font-sans">
+              <li>Figma (Prototyping &amp; Systems)</li>
+              <li>Adobe XD</li>
+              <li>Adobe Photoshop</li>
+              <li>Adobe Illustrator</li>
+              <li>Canva</li>
+            </ul>
+          </div>
+
+          <div class="skills-column glass-card">
+            <h3 class="column-title flex-center gap-2">
+              <svg class="icon text-neon-green" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              Technologies
+            </h3>
+            <ul class="skills-list font-sans">
+              <li>HTML5 &amp; Semantic Web</li>
+              <li>CSS3 &amp; Flexbox/Grid</li>
+              <li>JavaScript (ES6+)</li>
+              <li>React JS Basics</li>
+              <li>Git &amp; GitHub Version Control</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="page-break"></div>
+
+    <!-- 4. FEATURED PROJECTS SECTION -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        
+        <div class="section-header">
+          <span class="section-tag">03 / Case Studies</span>
+          <h2 class="section-title">Selected UIs</h2>
+        </div>
+
+        <div class="projects-grid">
+          
+          <!-- PROJECT 1: WATTNEXT -->
+          <article class="project-case-study glass-card">
+            <div class="case-header">
+              <span class="case-number font-mono">CASE 01</span>
+              <h3 class="case-title">WattNext EV Charging Mobile App</h3>
+              <p class="case-tagline">Design of a complete digital ecosystem for electric vehicle charging management.</p>
+            </div>
+            
+            <div class="case-details">
+              <div class="case-meta-grid">
+                <div>
+                  <h4>Problem</h4>
+                  <p>EV drivers suffer from charger location uncertainty, confusing payment workflows, and lack of real-time queue data, causing high range anxiety.</p>
+                </div>
+                <div>
+                  <h4>Solution</h4>
+                  <p>A unified mobile system providing predictive route charging advice, one-click contactless slots reservation, and a clear dashboard visualizer.</p>
+                </div>
+              </div>
+              
+              <div class="case-deep-dive">
+                
+                <div class="detail-block">
+                  <h5>User Persona &amp; Flow</h5>
+                  <p><strong>Persona:</strong> Arvind Kumar, a 34-year-old busy sales manager who drives an EV for work and needs reliable, fast public charging setups without delays.</p>
+                  <p><strong>Flow:</strong> Search charging location → Filter connector type &amp; speed → Select time slot → Reserve and pre-pay → Live navigation integration.</p>
+                </div>
+
+                <div class="detail-block">
+                  <h5>Design System &amp; Elements</h5>
+                  <p><strong>Color Board:</strong> Deep Space Slate background with Vibrant Electric Green accents (representing clean energy and action points).</p>
+                  <p><strong>Components:</strong> Floating charging status card, customized booking dialer, and animated connector status rings.</p>
+                </div>
+                
+                <div class="mobile-layout-grid font-sans">
+                  <div class="mock-screen">
+                    <span class="screen-label">1. Spot Charger</span>
+                    <div class="screen-body">
+                      <!-- SVG representation of Spot Charger screen -->
+                      <svg viewBox="0 0 200 320" width="100%" class="svg-screen">
+                        <rect width="200" height="320" rx="16" fill="#0A0A0C" stroke="#333" stroke-width="2"/>
+                        <circle cx="100" cy="140" r="70" fill="none" stroke="#22c55e" stroke-width="1.5" stroke-dasharray="4"/>
+                        <circle cx="100" cy="140" r="50" fill="none" stroke="#22c55e" stroke-width="1" stroke-dasharray="2"/>
+                        <circle cx="100" cy="140" r="12" fill="#22c55e" fill-opacity="0.3"/>
+                        <circle cx="100" cy="140" r="5" fill="#22c55e"/>
+                        <circle cx="60" cy="110" r="6" fill="#3b82f6"/>
+                        <circle cx="140" cy="160" r="6" fill="#ef4444"/>
+                        <circle cx="120" cy="90" r="6" fill="#22c55e"/>
+                        <rect x="15" y="15" width="170" height="15" rx="4" fill="#1f1f23"/>
+                        <rect x="25" y="20" width="60" height="5" rx="1" fill="#666"/>
+                        <rect x="15" y="240" width="170" height="65" rx="10" fill="#18181b" stroke="#333"/>
+                        <text x="25" y="258" fill="#fff" font-size="9" font-family="Outfit">Station: EcoCharge Hub</text>
+                        <text x="25" y="270" fill="#22c55e" font-size="8" font-family="Outfit">● 3/4 Chargers Free</text>
+                        <rect x="120" y="278" width="55" height="18" rx="9" fill="#22c55e"/>
+                        <text x="131" y="290" fill="#000" font-size="8" font-family="Space Grotesk" font-weight="bold">Reserve</text>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="mock-screen">
+                    <span class="screen-label">2. Reserve Slot</span>
+                    <div class="screen-body">
+                      <!-- SVG representation of Reserve Slot screen -->
+                      <svg viewBox="0 0 200 320" width="100%" class="svg-screen">
+                        <rect width="200" height="320" rx="16" fill="#0A0A0C" stroke="#333" stroke-width="2"/>
+                        <rect x="15" y="15" width="170" height="25" rx="5" fill="#18181b" stroke="#333"/>
+                        <text x="25" y="31" fill="#fff" font-size="9" font-family="Space Grotesk">Reserve Charging Slot</text>
+                        <text x="15" y="65" fill="#888" font-size="8" font-family="Outfit">Select Connection Type</text>
+                        <rect x="15" y="75" width="80" height="30" rx="6" fill="#18181b" stroke="#22c55e" stroke-width="1.5"/>
+                        <text x="22" y="93" fill="#fff" font-size="9" font-family="Space Grotesk">CCS2 (DC)</text>
+                        <text x="22" y="101" fill="#22c55e" font-size="6" font-family="Outfit">60kW Fast</text>
+                        <rect x="105" y="75" width="80" height="30" rx="6" fill="#18181b" stroke="#333"/>
+                        <text x="112" y="93" fill="#888" font-size="9" font-family="Space Grotesk">Type 2 (AC)</text>
+                        <text x="112" y="101" fill="#555" font-size="6" font-family="Outfit">22kW Charge</text>
+                        <text x="15" y="125" fill="#888" font-size="8" font-family="Outfit">Time Slot Selector</text>
+                        <circle cx="100" cy="200" r="45" fill="none" stroke="#22c55e" stroke-width="8" stroke-dasharray="282" stroke-dashoffset="70"/>
+                        <text x="100" y="198" fill="#fff" font-size="14" font-family="Space Grotesk" font-weight="bold" text-anchor="middle">45 min</text>
+                        <text x="100" y="210" fill="#22c55e" font-size="7" font-family="Outfit" text-anchor="middle">Est: ₹350.00</text>
+                        <rect x="15" y="270" width="170" height="35" rx="8" fill="#22c55e"/>
+                        <text x="100" y="291" fill="#000" font-size="10" font-family="Space Grotesk" font-weight="bold" text-anchor="middle">Proceed to Payment</text>
+                      </svg>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </article>
+
+          <div class="page-break"></div>
+
+          <!-- PROJECT 2: QUANTIX AI -->
+          <article class="project-case-study glass-card">
+            <div class="case-header">
+              <span class="case-number font-mono">CASE 02</span>
+              <h3 class="case-title">Quantix AI Dashboard</h3>
+              <p class="case-tagline">Inventory management, charts, data grids, and AI predictive layouts.</p>
+            </div>
+            <div class="case-details">
+              <div class="case-meta-grid">
+                <div>
+                  <h4>Context</h4>
+                  <p>Medium-to-large retail operations face supply inefficiencies due to disconnected telemetry data and complex, un-actionable inventory lists.</p>
+                </div>
+                <div>
+                  <h4>Execution</h4>
+                  <p>Designed a dark-themed desktop layout mapping real-time warehouse volumes, stocking metrics, and an integrated AI optimization assistant.</p>
+                </div>
+              </div>
+              <div class="case-deep-dive">
+                <div class="detail-block">
+                  <h5>AI Recommendation &amp; Data Grids</h5>
+                  <p><strong>System Highlights:</strong> Displays warning thresholds for under-stocked goods, integrates predictive sales forecasting, and provides an inline table layout with inline search sorting.</p>
+                </div>
+                
+                <div class="desktop-layout-mock">
+                  <span class="screen-label">Inventory Control Hub</span>
+                  <!-- SVG representation of desktop dashboard -->
+                  <svg viewBox="0 0 500 280" width="100%" class="svg-screen">
+                    <rect width="500" height="280" rx="10" fill="#0D0D11" stroke="#222" stroke-width="2"/>
+                    <!-- Sidebar -->
+                    <rect x="0" y="0" width="70" height="280" fill="#09090C" stroke="#1f1f23" stroke-width="1"/>
+                    <circle cx="35" cy="30" r="14" fill="#00f0ff" fill-opacity="0.15"/>
+                    <circle cx="35" cy="30" r="5" fill="#00f0ff"/>
+                    <rect x="15" y="70" width="40" height="12" rx="3" fill="#18181b"/>
+                    <rect x="15" y="95" width="40" height="12" rx="3" fill="#18181b"/>
+                    <rect x="15" y="120" width="40" height="12" rx="3" fill="#18181b"/>
+                    <rect x="15" y="145" width="40" height="12" rx="3" fill="#18181b"/>
+                    <!-- Header -->
+                    <rect x="70" y="0" width="430" height="40" fill="#09090C" stroke="#1f1f23" stroke-width="1"/>
+                    <text x="90" y="24" fill="#fff" font-size="11" font-family="Space Grotesk" font-weight="bold">Quantix Dashboard</text>
+                    <rect x="360" y="10" width="120" height="20" rx="10" fill="#18181b" stroke="#333" stroke-width="1"/>
+                    <text x="380" y="23" fill="#666" font-size="8" font-family="Outfit">Search inventory...</text>
+                    <!-- Main Grid -->
+                    <rect x="90" y="55" width="120" height="55" rx="8" fill="#15151a" stroke="#222"/>
+                    <text x="102" y="72" fill="#888" font-size="8" font-family="Outfit">Total Assets</text>
+                    <text x="102" y="92" fill="#fff" font-size="16" font-family="Space Grotesk" font-weight="bold">₹24,80,900</text>
+                    
+                    <rect x="225" y="55" width="120" height="55" rx="8" fill="#15151a" stroke="#222"/>
+                    <text x="237" y="72" fill="#888" font-size="8" font-family="Outfit">Out of Stock</text>
+                    <text x="237" y="92" fill="#ef4444" font-size="16" font-family="Space Grotesk" font-weight="bold">04 Items</text>
+                    
+                    <rect x="360" y="55" width="120" height="55" rx="8" fill="#15151a" stroke="#00f0ff" stroke-width="1" stroke-opacity="0.3"/>
+                    <text x="372" y="72" fill="#00f0ff" font-size="8" font-family="Outfit">AI Forecast</text>
+                    <text x="372" y="92" fill="#fff" font-size="11" font-family="Space Grotesk" font-weight="bold">Restock Needed</text>
+
+                    <!-- Chart Grid -->
+                    <rect x="90" y="125" width="220" height="135" rx="8" fill="#15151a" stroke="#222"/>
+                    <text x="102" y="142" fill="#fff" font-size="9" font-family="Space Grotesk">Sales Projection Analytics</text>
+                    <path d="M 110 220 L 140 180 L 170 190 L 200 160 L 230 170 L 260 148 L 290 135" fill="none" stroke="#00f0ff" stroke-width="2.5"/>
+                    <line x1="110" y1="230" x2="290" y2="230" stroke="#333" stroke-width="1"/>
+                    
+                    <!-- Table Grid -->
+                    <rect x="325" y="125" width="155" height="135" rx="8" fill="#15151a" stroke="#222"/>
+                    <text x="335" y="142" fill="#fff" font-size="9" font-family="Space Grotesk">Stock Warning List</text>
+                    <rect x="335" y="155" width="135" height="20" rx="3" fill="#1f1f24"/>
+                    <text x="340" y="168" fill="#fff" font-size="8" font-family="Outfit">Silicon Chips</text>
+                    <text x="435" y="168" fill="#ef4444" font-size="8" font-family="Outfit">2 Left</text>
+                    <rect x="335" y="180" width="135" height="20" rx="3" fill="#1f1f24"/>
+                    <text x="340" y="193" fill="#fff" font-size="8" font-family="Outfit">Core Sensors</text>
+                    <text x="435" y="193" fill="#ef4444" font-size="8" font-family="Outfit">0 Left</text>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <div class="page-break"></div>
+
+          <!-- PROJECT 3 & 4 SIDE BY SIDE -->
+          <div class="double-projects-row">
+            <article class="project-case-study glass-card">
+              <div class="case-header">
+                <span class="case-number font-mono">CASE 03</span>
+                <h3 class="case-title">Travel Booking App UI</h3>
+                <p class="case-tagline">Integrated reservation flows, maps, and flight tracking screens.</p>
+              </div>
+              <div class="case-details text-xs pt-4 border-t border-white/5 space-y-3 font-sans">
+                <p><strong>Design Approach:</strong> Created a luxury minimal travel layout emphasizing clean typography and organic landscape photography overlays. Focused on structural white-space layouts.</p>
+                <p><strong>Features:</strong> Visual booking status indicators, smooth transition panels, and responsive desktop/mobile mockups.</p>
+              </div>
+            </article>
+
+            <article class="project-case-study glass-card">
+              <div class="case-header">
+                <span class="case-number font-mono">CASE 04</span>
+                <h3 class="case-title">Food Delivery Mobile UI</h3>
+                <p class="case-tagline">Modern mobile screens optimized for zero-friction fast ordering.</p>
+              </div>
+              <div class="case-details text-xs pt-4 border-t border-white/5 space-y-3 font-sans">
+                <p><strong>Design Approach:</strong> Created interactive menus, dynamic cart widgets, and live courier tracking maps. Emphasized clear primary action buttons and high contrast panels.</p>
+                <p><strong>Features:</strong> Animated product add-on dials, interactive cards, and highly optimized spacing structures.</p>
+              </div>
+            </article>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <div class="page-break"></div>
+
+    <!-- 5. GRAPHIC DESIGN SECTION -->
+    <section id="graphics" class="section graphics-section">
+      <div class="container">
+        
+        <div class="section-header">
+          <span class="section-tag">04 / Visual Assets</span>
+          <h2 class="section-title">Graphic Design</h2>
+        </div>
+
+        <!-- High Fidelity SVG Graphic Design Gallery -->
+        <div class="graphics-grid font-sans">
+          
+          <!-- Event Poster -->
+          <div class="graphic-card glass-card">
+            <div class="graphic-wrapper">
+              <svg viewBox="0 0 200 280" class="graphic-svg">
+                <rect width="200" height="280" fill="#0D0A14"/>
+                <path d="M 0 100 Q 100 0 200 100 T 200 280" fill="#ff007f" fill-opacity="0.1"/>
+                <circle cx="100" cy="120" r="50" fill="none" stroke="#ff007f" stroke-width="2"/>
+                <circle cx="100" cy="120" r="60" fill="none" stroke="#bd00ff" stroke-width="1" stroke-dasharray="4"/>
+                <text x="10" y="30" fill="#ff007f" font-size="8" font-family="Space Grotesk" font-weight="bold" letter-spacing="2">SUMMIT 2026</text>
+                <text x="10" y="240" fill="#fff" font-size="14" font-family="Space Grotesk" font-weight="bold">DESIGN &amp;<br>AESTHETICS</text>
+                <text x="10" y="270" fill="#888" font-size="6">COIMBATORE · OCT 12-14</text>
+              </svg>
+            </div>
+            <span class="graphic-label">Event Poster</span>
+          </div>
+
+          <!-- Webinar Poster -->
+          <div class="graphic-card glass-card">
+            <div class="graphic-wrapper">
+              <svg viewBox="0 0 200 280" class="graphic-svg">
+                <rect width="200" height="280" fill="#070C14"/>
+                <line x1="20" y1="20" x2="180" y2="20" stroke="#00f0ff" stroke-width="1"/>
+                <line x1="20" y1="260" x2="180" y2="260" stroke="#00f0ff" stroke-width="1"/>
+                <rect x="40" y="80" width="120" height="90" rx="8" fill="#111c30" stroke="#00f0ff" stroke-width="1.5" stroke-opacity="0.5"/>
+                <text x="50" y="110" fill="#00f0ff" font-size="8" font-family="IBM Plex Mono">IMPORT_AI</text>
+                <text x="50" y="130" fill="#fff" font-size="12" font-family="Space Grotesk" font-weight="bold">NEURAL NETS</text>
+                <text x="50" y="145" fill="#fff" font-size="12" font-family="Space Grotesk" font-weight="bold">IN UI/UX</text>
+                <text x="20" y="45" fill="#00f0ff" font-size="7" font-family="IBM Plex Mono" font-weight="bold">TECHNOLOGY WEBINAR</text>
+                <text x="20" y="250" fill="#666" font-size="6">FREE REGISTRATION · NOV 2026</text>
+              </svg>
+            </div>
+            <span class="graphic-label">Tech Webinar Poster</span>
+          </div>
+
+          <!-- Hiring Banner -->
+          <div class="graphic-card glass-card">
+            <div class="graphic-wrapper">
+              <svg viewBox="0 0 200 280" class="graphic-svg">
+                <rect width="200" height="280" fill="#090E0F"/>
+                <polygon points="120,0 200,0 200,280 40,280" fill="#39ff14" fill-opacity="0.08"/>
+                <circle cx="150" cy="80" r="30" fill="none" stroke="#39ff14" stroke-width="1.5"/>
+                <text x="20" y="60" fill="#39ff14" font-size="18" font-family="Space Grotesk" font-weight="bold">WE ARE</text>
+                <text x="20" y="85" fill="#fff" font-size="18" font-family="Space Grotesk" font-weight="bold">HIRING</text>
+                <text x="20" y="120" fill="#fff" font-size="10" font-family="Outfit" font-weight="bold">UI/UX Design Intern</text>
+                <text x="20" y="135" fill="#888" font-size="7" font-family="Outfit">Join our high-paced creative tech team.</text>
+                <rect x="20" y="160" width="80" height="20" rx="4" fill="#39ff14"/>
+                <text x="60" y="172" fill="#000" font-size="8" font-family="Space Grotesk" font-weight="bold" text-anchor="middle">Apply Now</text>
+              </svg>
+            </div>
+            <span class="graphic-label">Startup Hiring Banner</span>
+          </div>
+
+          <!-- Instagram Post -->
+          <div class="graphic-card glass-card">
+            <div class="graphic-wrapper">
+              <svg viewBox="0 0 200 280" class="graphic-svg">
+                <rect width="200" height="280" fill="#14090A"/>
+                <rect x="20" y="40" width="160" height="160" rx="10" fill="#1f1415" stroke="#ffaa00" stroke-width="1.5"/>
+                <circle cx="100" cy="120" r="35" fill="none" stroke="#ffaa00" stroke-width="2"/>
+                <text x="100" y="124" fill="#fff" font-size="10" font-family="Space Grotesk" font-weight="bold" text-anchor="middle">CREATIVE</text>
+                <text x="20" y="230" fill="#fff" font-size="11" font-family="Space Grotesk" font-weight="bold">Instagram Aesthetics</text>
+                <text x="20" y="245" fill="#888" font-size="7">Consistent grids, fonts, and dark structures.</text>
+              </svg>
+            </div>
+            <span class="graphic-label">Instagram Post Layout</span>
+          </div>
+
+          <!-- Product Ad -->
+          <div class="graphic-card glass-card">
+            <div class="graphic-wrapper">
+              <svg viewBox="0 0 200 280" class="graphic-svg">
+                <rect width="200" height="280" fill="#060606"/>
+                <!-- Headphone Outline representation -->
+                <circle cx="100" cy="110" r="45" fill="none" stroke="#bd00ff" stroke-width="1.5" stroke-opacity="0.3"/>
+                <path d="M60 140 C 60 70, 140 70, 140 140" fill="none" stroke="#fff" stroke-width="3"/>
+                <rect x="50" y="130" width="16" height="30" rx="8" fill="#bd00ff"/>
+                <rect x="134" y="130" width="16" height="30" rx="8" fill="#bd00ff"/>
+                <text x="100" y="210" fill="#fff" font-size="12" font-family="Space Grotesk" font-weight="bold" text-anchor="middle">SILENT SONIC</text>
+                <text x="100" y="225" fill="#bd00ff" font-size="8" font-family="Outfit" text-anchor="middle" font-weight="bold">Active Noise Cancellation</text>
+                <text x="100" y="250" fill="#444" font-size="7" font-family="Outfit" text-anchor="middle">₹18,900.00</text>
+              </svg>
+            </div>
+            <span class="graphic-label">Product Advertisement</span>
+          </div>
+
+          <!-- YouTube Thumbnail -->
+          <div class="graphic-card glass-card">
+            <div class="graphic-wrapper">
+              <svg viewBox="0 0 200 280" class="graphic-svg">
+                <rect width="200" height="280" fill="#1C0A00"/>
+                <polygon points="0,120 200,50 200,280 0,280" fill="#ffaa00" fill-opacity="0.07"/>
+                <circle cx="100" cy="100" r="30" fill="#ffaa00" fill-opacity="0.1"/>
+                <!-- Play symbol -->
+                <polygon points="93,88 113,100 93,112" fill="#ffaa00"/>
+                <text x="20" y="170" fill="#ffaa00" font-size="18" font-family="Space Grotesk" font-weight="bold">UI IN 10m</text>
+                <text x="20" y="195" fill="#fff" font-size="12" font-family="Space Grotesk" font-weight="bold">Figma Pro Tips</text>
+                <text x="20" y="210" fill="#888" font-size="8" font-family="Outfit">Build dynamic variants fast.</text>
+              </svg>
+            </div>
+            <span class="graphic-label">YouTube Thumbnail</span>
+          </div>
+
+          <!-- Festival Poster -->
+          <div class="graphic-card glass-card">
+            <div class="graphic-wrapper">
+              <svg viewBox="0 0 200 280" class="graphic-svg">
+                <rect width="200" height="280" fill="#0C0200"/>
+                <circle cx="100" cy="110" r="50" fill="none" stroke="#ef4444" stroke-width="1" stroke-opacity="0.3"/>
+                <!-- Diya representation -->
+                <path d="M70 130 C70 160, 130 160, 130 130 Z" fill="#ff8c00"/>
+                <path d="M100 130 Q105 105 100 95 Q95 105 100 130" fill="#ffd700"/>
+                <text x="100" y="210" fill="#ff8c00" font-size="14" font-family="Space Grotesk" font-weight="bold" text-anchor="middle" letter-spacing="1">HAPPY DIWALI</text>
+                <text x="100" y="225" fill="#888" font-size="7" font-family="Outfit" text-anchor="middle">Festival of Lights &amp; Prosperity</text>
+              </svg>
+            </div>
+            <span class="graphic-label">Festival Poster</span>
+          </div>
+
+          <!-- College Banner -->
+          <div class="graphic-card glass-card">
+            <div class="graphic-wrapper">
+              <svg viewBox="0 0 200 280" class="graphic-svg">
+                <rect width="200" height="280" fill="#0D091A"/>
+                <line x1="20" y1="40" x2="20" y2="240" stroke="#bd00ff" stroke-width="2"/>
+                <text x="35" y="80" fill="#bd00ff" font-size="18" font-family="Space Grotesk" font-weight="bold">ZEST</text>
+                <text x="35" y="105" fill="#fff" font-size="18" font-family="Space Grotesk" font-weight="bold">SYMPO</text>
+                <text x="35" y="130" fill="#888" font-size="8" font-family="IBM Plex Mono">COMP.COMM.ENGG</text>
+                <text x="35" y="160" fill="#fff" font-size="9" font-family="Outfit">VSB College Conference</text>
+                <rect x="35" y="190" width="70" height="18" rx="3" fill="#1a1235" stroke="#bd00ff" stroke-width="1"/>
+                <text x="70" y="202" fill="#bd00ff" font-size="7" font-family="Space Grotesk" font-weight="bold" text-anchor="middle">Register 2026</text>
+              </svg>
+            </div>
+            <span class="graphic-label">College Event Banner</span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <div class="page-break"></div>
+
+    <!-- 6. DESIGN PROCESS SECTION -->
+    <section id="process" class="section process-section">
+      <div class="container">
+        
+        <div class="section-header">
+          <span class="section-tag">05 / Methodology</span>
+          <h2 class="section-title">Design Process</h2>
+        </div>
+
+        <div class="process-flow font-sans">
+          
+          <div class="process-step glass-card">
+            <span class="step-num text-glow">01</span>
+            <h3 class="step-name">Research</h3>
+            <p class="step-desc">Conduct user interviews, compile persona attributes, evaluate competitors, and gather real data requirements.</p>
+          </div>
+
+          <div class="step-arrow no-print">→</div>
+
+          <div class="process-step glass-card">
+            <span class="step-num text-glow">02</span>
+            <h3 class="step-name">Wireframe</h3>
+            <p class="step-desc">Formulate grid sizes, outline low-fidelity mockups, and run structural layout reviews before styling.</p>
+          </div>
+
+          <div class="step-arrow no-print">→</div>
+
+          <div class="process-step glass-card">
+            <span class="step-num text-glow">03</span>
+            <h3 class="step-name">Prototype</h3>
+            <p class="step-desc">Establish robust Figma systems, link component interactions, and build high-fidelity animations.</p>
+          </div>
+
+          <div class="step-arrow no-print">→</div>
+
+          <div class="process-step glass-card">
+            <span class="step-num text-glow">04</span>
+            <h3 class="step-name">Testing</h3>
+            <p class="step-desc">Run user validation trials, identify workflow constraints, and iterate spacing details based on feedback.</p>
+          </div>
+
+          <div class="step-arrow no-print">→</div>
+
+          <div class="process-step glass-card">
+            <span class="step-num text-glow">05</span>
+            <h3 class="step-name">Final UI</h3>
+            <p class="step-desc">Quantize visual elements, structure inspect-ready handoff directories, and code frontend frames.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <div class="page-break"></div>
+
+    <!-- 7. CONTACT SECTION -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        
+        <div class="section-header">
+          <span class="section-tag">06 / Connections</span>
+          <h2 class="section-title">Get in touch.</h2>
+        </div>
+
+        <div class="contact-grid">
+          
+          <div class="contact-info space-y-6">
+            <p class="contact-lead-text">
+              I am open to in-office internships, visual collaborations, and junior design openings. Reach out directly using any channel below.
+            </p>
+            <div class="info-blocks font-sans">
+              
+              <a href="mailto:thenameisashif@gmail.com" class="info-card glass-card block-hover">
+                <svg class="icon text-neon-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <div>
+                  <span class="card-tag">Email Address</span>
+                  <span class="card-value">thenameisashif@gmail.com</span>
+                </div>
+              </a>
+
+              <a href="tel:+917603888352" class="info-card glass-card block-hover">
+                <svg class="icon text-neon-purple" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <div>
+                  <span class="card-tag">Phone Line</span>
+                  <span class="card-value">+91 7603888352</span>
+                </div>
+              </a>
+
+              <div class="info-card glass-card">
+                <svg class="icon text-neon-green" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <div>
+                  <span class="card-tag">Location</span>
+                  <span class="card-value">Dharapuram, Tiruppur, TN</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-wrapper glass-card">
+            <form id="portfolioContactForm" class="contact-form font-sans">
+              <div class="form-group">
+                <label for="formName">Your Name</label>
+                <input type="text" id="formName" required placeholder="Enter name">
+              </div>
+              <div class="form-group">
+                <label for="formEmail">Email Address</label>
+                <input type="email" id="formEmail" required placeholder="Enter email">
+              </div>
+              <div class="form-group">
+                <label for="formMessage">Message Description</label>
+                <textarea id="formMessage" required rows="4" placeholder="Brief project or job description..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-submit">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9"/></svg>
+                Send Proposal
+              </button>
+            </form>
+            <div class="form-success-popup" id="formSuccessPopup">
+              <svg class="icon success-icon" viewBox="0 0 24 24" fill="none" stroke="#39ff14" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              <h4>Message Transmitted</h4>
+              <p>Your message has been sent successfully. I will get back to you shortly.</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer font-mono">
+    <div class="container footer-container">
+      <span>© 2026 Mohamed Ashif. All rights reserved.</span>
+      <span>Designed for Hash Agile Internship Application</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
